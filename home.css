@@ -16,27 +16,27 @@ html{
 }
 @font-face{
     font-family: 'manrope-light' ;
-    src: url(/FONTS/manrope-light.otf);
+    src: url(./FONTS/manrope-light.otf);
 }
 @font-face{
     font-family: 'manrope-medium';
-    src: url(/FONTS/manrope-medium.otf);
+    src: url(./FONTS/manrope-medium.otf);
 }
 @font-face{
     font-family: 'poppins-medium';
-    src: url(/FONTS/Poppins-Medium.ttf);
+    src: url(./FONTS/Poppins-Medium.ttf);
 }
 @font-face{
     font-family: 'poppins-light';
-    src: url(/FONTS/Poppins-Light.ttf);
+    src: url(./FONTS/Poppins-Light.ttf);
 }
 @font-face{
     font-family: 'inter-medium';
-    src: url(/FONTS/Inter_18pt-Medium.ttf);
+    src: url(./FONTS/Inter_18pt-Medium.ttf);
 }
 @font-face{
     font-family: 'inter-light';
-    src: url(/FONTS/Inter_18pt-Light.ttf);
+    src: url(./FONTS/Inter_18pt-Light.ttf);
 }
 
 /* fIRST-SECTION */
